@@ -552,8 +552,8 @@ function createOfficialPhoto(fileName, galleryKey, index) {
       note: gallery.label,
       width: dimensions.width,
       height: dimensions.height,
-      src: `./assets/fotos/${galleryKey}/${encodeURI(fileName)}`,
-      originalSrc: `./assets/fotos/${galleryKey}/${encodeURI(fileName)}`,
+      src: `./assets/fotos/${encodeURI(`${galleryKey}-${fileName}`)}`,
+      originalSrc: `./assets/fotos/${encodeURI(`${galleryKey}-${fileName}`)}`,
     },
     galleryKey,
     index
